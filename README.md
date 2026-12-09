@@ -3,7 +3,13 @@
 
 ### Build Scalable Software Without Overengineering
 
-<p align="center">
+<p>
+  <a href="https://www.amazon.com/dp/B0HTS5NZJ6">
+    <img src="cover.jpg" alt="System Design for Solo Developers — Book Cover" width="320" />
+  </a>
+</p>
+
+<p>
   <a href="https://www.amazon.com/dp/B0HTS5NZJ6">
     <strong>📘 Get the Book on Amazon</strong>
   </a>
