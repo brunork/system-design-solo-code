@@ -1,3 +1,65 @@
+
+# System Design for Solo Developers
+
+### Build Scalable Software Without Overengineering
+
+<p align="center">
+  <a href="https://www.amazon.com/dp/B0HTS5NZJ6">
+    <strong>📘 Get the Book on Amazon</strong>
+  </a>
+</p>
+
+**A practical guide to designing, building, and scaling reliable software — without unnecessary complexity.**
+
+Building software alone doesn't mean you have to build fragile systems. And building scalable software doesn't mean you need enterprise-level architecture from day one.
+
+*System Design for Solo Developers* is a practical guide for independent developers, indie hackers, and technical founders who want to make smarter architectural decisions at every stage of their products.
+
+Whether you're launching your first SaaS, evolving a growing application, or building products with AI-powered development tools, this book helps you understand what matters, what doesn't, and when to introduce complexity.
+
+## What You'll Learn
+
+- **Software Architecture:** Choose the right architecture for your product and its stage of growth.
+- **Monoliths & SaaS:** Build maintainable systems without premature microservices.
+- **Data & Infrastructure:** Make informed decisions about databases, storage, APIs, and infrastructure.
+- **Authentication & Background Jobs:** Design essential backend components reliably.
+- **Reliability & Observability:** Monitor, debug, and improve production systems.
+- **Performance & Scaling:** Understand caching, bottlenecks, infrastructure costs, and scaling strategies.
+- **Architectural Evolution:** Learn how to evolve your system as your product grows.
+
+## Who Is This Book For?
+
+- Solo developers and independent software engineers.
+- Indie hackers and SaaS founders.
+- Full-stack developers building products end-to-end.
+- Freelancers responsible for architectural decisions.
+- Developers leveraging AI coding assistants to build software faster.
+
+## The Philosophy
+
+> Build for where you are. Design for where you're going.
+
+Good architecture isn't about choosing the most sophisticated technology or following enterprise patterns blindly.
+
+It's about understanding trade-offs, reducing unnecessary complexity, and making decisions that keep your software reliable, maintainable, and ready to evolve.
+
+## Get the Book
+
+Available on Amazon across multiple international marketplaces.
+
+<p align="center">
+  <a href="https://www.amazon.com/dp/B0HTS5NZJ6">
+    <img src="https://img.shields.io/badge/Read%20on-Amazon-orange?style=for-the-badge&logo=amazon" alt="Get the book on Amazon" />
+  </a>
+</p>
+
+**[Get your copy on Amazon →](https://www.amazon.com/dp/B0HTS5NZJ6)**
+
+---
+
+*Written for developers who build, ship, and own their software.*
+
+
 # Companion code: System Design for Solo Developers
 
 The Tidings code used in the book's examples. Every script here was executed for the book
